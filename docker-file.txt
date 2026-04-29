@@ -1,0 +1,5 @@
+then run these commands Docker build:
+docker build -t docker-demo:v2 .
+ 
+dockerrun:
+docker run -d -p 3001:3000 --name my-app-v2 docker-demo:v2
